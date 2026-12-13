@@ -43,7 +43,7 @@ def train_model(df: pd.DataFrame, target_col: str):
         mlflow.log_metric("recall", rec)
         mlflow.xgboost.log_model(model, "model")
 
-        # 🔑 Log dataset so it shows in MLflow UI
+        # Log dataset so it shows in MLflow UI
         train_ds = mlflow.data.from_pandas(df, source="training_data")
         mlflow.log_input(train_ds, context="training")
 
