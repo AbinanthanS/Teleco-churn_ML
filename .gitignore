@@ -1,22 +1,19 @@
-# venvs
+
+.git
+.github
+.gitignore
+.gradio
+.DS_Store
+**/.DS_Store
+__pycache__/
+**/__pycache__/
+*.pyc
 .venv/
 venv/
 env/
-
-# OS cruft
-.DS_Store
-
-# Python cache
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Big artifacts we don't want in git
+data/
+notebooks/
+scripts/
 mlruns/
-artifacts/
-data/raw/
-data/processed/
-
-# BUT keep our bundled serving model in the repo
-!src/serving/model/
-!src/serving/model/**
+*.md
+ 
